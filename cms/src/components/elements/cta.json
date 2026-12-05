@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_elements_ctas",
+  "info": {
+    "displayName": "cta"
+  },
+  "options": {},
+  "attributes": {
+    "idleLabel": {
+      "type": "string"
+    },
+    "inProgressLabel": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

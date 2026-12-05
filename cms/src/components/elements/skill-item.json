@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_elements_skill_items",
+  "info": {
+    "displayName": "skill-item"
+  },
+  "options": {},
+  "attributes": {
+    "slugs": {
+      "type": "component",
+      "component": "shared.basic-elements",
+      "repeatable": true
+    },
+    "experience": {
+      "type": "blocks"
+    },
+    "name": {
+      "type": "string"
+    },
+    "technologies": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::technology.technology"
+    }
+  },
+  "config": {}
+}

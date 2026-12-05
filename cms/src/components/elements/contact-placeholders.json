@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_elements_contact_placeholders",
+  "info": {
+    "displayName": "contact-placeholders"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "component",
+      "component": "elements.cta",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

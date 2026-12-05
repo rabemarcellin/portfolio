@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sections": {
+    "collectionTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "Technology",
+          "id": "grp_9390c19804104ab38d22875e",
+          "children": []
+        }
+      ]
+    },
+    "singleTypes": {
+      "groups": []
+    }
+  }
+}

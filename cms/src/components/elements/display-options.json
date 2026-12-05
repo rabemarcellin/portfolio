@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_display_options",
+  "info": {
+    "displayName": "display-options"
+  },
+  "options": {},
+  "attributes": {
+    "showBio": {
+      "type": "boolean",
+      "default": false
+    },
+    "showUserLinks": {
+      "type": "boolean",
+      "default": false
+    },
+    "showUserCV": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

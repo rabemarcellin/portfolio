@@ -1,0 +1,9 @@
+@reference "../../../app/theme.css";
+
+.language__item {
+  @apply m-2 rounded-xl border border-border bg-card p-4 transition duration-300 hover:shadow;
+}
+
+.language__item__details {
+  @apply mt-8 leading-relaxed text-muted-foreground;
+}

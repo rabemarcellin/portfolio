@@ -1,0 +1,10 @@
+@reference "../../../app/theme.css";
+
+.contact__input {
+  @apply w-full rounded-xl border border-transparent p-2 focus:border-border focus:bg-muted focus:ring-0;
+  @apply outline-none ;
+}
+
+.contact__input--textarea {
+  height: 9rem;
+}

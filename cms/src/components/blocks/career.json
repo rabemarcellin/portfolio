@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_careers",
+  "info": {
+    "displayName": "career"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "data": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::career.career"
+    }
+  },
+  "config": {}
+}

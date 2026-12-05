@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_blocks_services",
+  "info": {
+    "displayName": "service"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "domains": {
+      "type": "component",
+      "component": "shared.basic-elements",
+      "repeatable": true
+    },
+    "data": {
+      "type": "component",
+      "component": "shared.basic-elements",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

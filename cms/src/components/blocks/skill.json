@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_skills",
+  "info": {
+    "displayName": "skills"
+  },
+  "options": {},
+  "attributes": {
+    "data": {
+      "type": "component",
+      "component": "elements.skill-item",
+      "repeatable": true
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,188 @@
+@import "./theme.css";
+
+:root {
+  --background: #f3f0e8;
+  --foreground: #161513;
+  --card: #faf8f3;
+  --card-foreground: #161513;
+  --primary: #161513;
+  --primary-foreground: #f3f0e8;
+  --secondary: #e11d2e;
+  --secondary-foreground: #fff8f5;
+  --muted: #e7e2d6;
+  --muted-foreground: #5c564c;
+  --accent: #f8d9d4;
+  --accent-foreground: #161513;
+  --border: #ddd6c8;
+  --input: #faf8f3;
+  --input-foreground: #161513;
+
+  --surface: #e8e2d4;
+  --surface-hover: #faf8f3;
+  --surface-border: #cfc6b6;
+  --divider: #cfc6b6;
+  --frame: #161513;
+  --glass: color-mix(in srgb, #faf8f3 78%, transparent);
+  --navbar: color-mix(in srgb, #f3f0e8 86%, transparent);
+  --overlay: color-mix(in srgb, #f3f0e8 82%, transparent);
+  --shadow-tint: #161513;
+
+  --destructive: #c2412d;
+  --destructive-foreground: #fff8f5;
+  --success: #1f7a4d;
+  --success-foreground: #f3fff8;
+  --warning: #b86e14;
+  --warning-foreground: #1a1204;
+  --info: #1e4d73;
+  --info-foreground: #f4f8fb;
+
+  --chart-1: #2c4a3e;
+  --chart-2: #d6453a;
+  --chart-3: #e09a12;
+  --chart-4: #d4654a;
+  --chart-5: #3d5a80;
+  --chart-6: #7a4e6a;
+  --chart-7: #1f7a4d;
+
+  --chrome-close: #ff5f57;
+  --chrome-minimize: #febc2e;
+  --chrome-zoom: #28c840;
+
+  --rc-gradient: color-mix(in srgb, #faf8f3 80%, transparent);
+  --rc-gradient-dark: color-mix(in srgb, #161513 80%, transparent);
+}
+
+.dark {
+  --background: #100f0c;
+  --foreground: #f3f0e8;
+  --card: #1c1b17;
+  --card-foreground: #f3f0e8;
+  --primary: #f3f0e8;
+  --primary-foreground: #161513;
+  --secondary: #e11d2e;
+  --secondary-foreground: #fff8f5;
+  --muted: #2a2824;
+  --muted-foreground: #b7b1a4;
+  --accent: #3a1614;
+  --accent-foreground: #ff5a4a;
+  --border: #34322c;
+  --input: #141311;
+  --input-foreground: #f3f0e8;
+
+  --surface: #141311;
+  --surface-hover: #1c1b17;
+  --surface-border: #3f3c36;
+  --divider: #3f3c36;
+  --frame: #0a0908;
+  --glass: color-mix(in srgb, #100f0c 74%, transparent);
+  --navbar: color-mix(in srgb, #100f0c 86%, transparent);
+  --overlay: color-mix(in srgb, #0a0908 74%, transparent);
+  --shadow-tint: #0a0908;
+
+  --destructive: #e06a56;
+  --destructive-foreground: #1a0907;
+  --success: #7dcead;
+  --success-foreground: #062117;
+  --warning: #e0a15a;
+  --warning-foreground: #1a1204;
+  --info: #8eb4d4;
+  --info-foreground: #0c1a28;
+
+  --chart-1: #7dcead;
+  --chart-2: #ff5a4a;
+  --chart-3: #f0b429;
+  --chart-4: #f08a6e;
+  --chart-5: #8eafd6;
+  --chart-6: #d4a0bc;
+  --chart-7: #5dcaa0;
+
+  --chrome-close: #ff5f57;
+  --chrome-minimize: #febc2e;
+  --chrome-zoom: #28c840;
+
+  --rc-gradient: color-mix(in srgb, #f3f0e8 14%, transparent);
+  --rc-gradient-dark: color-mix(in srgb, #0a0908 86%, transparent);
+}
+
+.theme-invert {
+  --background: #0c0b09;
+  --foreground: #f6f3ea;
+  --card: #161513;
+  --card-foreground: #f6f3ea;
+  --primary: #f6f3ea;
+  --primary-foreground: #161513;
+  --secondary: #e11d2e;
+  --secondary-foreground: #fff8f5;
+  --muted: #1c1b17;
+  --muted-foreground: #b7b1a4;
+  --accent: #3a1614;
+  --accent-foreground: #ff5a4a;
+  --border: #34322c;
+  --input: #141311;
+  --input-foreground: #f6f3ea;
+
+  --surface: #161513;
+  --surface-hover: #1c1b17;
+  --surface-border: #3f3c36;
+  --divider: #3f3c36;
+  --frame: #0a0908;
+  --glass: color-mix(in srgb, #0c0b09 68%, transparent);
+  --navbar: color-mix(in srgb, #0c0b09 78%, transparent);
+  --overlay: color-mix(in srgb, #0a0908 76%, transparent);
+  --shadow-tint: #0a0908;
+
+  --destructive: #e06a56;
+  --destructive-foreground: #1a0907;
+  --success: #7dcead;
+  --success-foreground: #062117;
+  --warning: #e0a15a;
+  --warning-foreground: #1a1204;
+  --info: #8eb4d4;
+  --info-foreground: #0c1a28;
+
+  --chart-1: #7dcead;
+  --chart-2: #ff5a4a;
+  --chart-3: #f0b429;
+  --chart-4: #f08a6e;
+  --chart-5: #8eafd6;
+  --chart-6: #d4a0bc;
+  --chart-7: #5dcaa0;
+
+  --chrome-close: #ff5f57;
+  --chrome-minimize: #febc2e;
+  --chrome-zoom: #28c840;
+
+  --rc-gradient: color-mix(in srgb, #f6f3ea 12%, transparent);
+  --rc-gradient-dark: color-mix(in srgb, #0a0908 86%, transparent);
+}
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+        color-scheme: light;
+    }
+
+    html.dark {
+        color-scheme: dark;
+    }
+
+  body {
+    @apply text-sm bg-background text-foreground;
+    @apply md:text-base;
+  }
+  
+  a {
+    @apply text-current no-underline;
+  }
+}
+
+@layer components {
+  .title {
+    @apply text-3xl my-4 font-bold mb-2;
+    @apply md:text-5xl md:my-8;
+  }
+
+  .title--center {
+    @apply text-center;
+  }
+}

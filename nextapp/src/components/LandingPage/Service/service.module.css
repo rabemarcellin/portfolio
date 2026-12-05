@@ -1,0 +1,14 @@
+@reference "../../../app/theme.css";
+
+.service__domain__item {
+    @apply hover:border-border bg-muted text-muted-foreground py-2 px-8 rounded-xl;
+}
+
+.service__item {
+    @apply flex gap-8 my-6 items-center text-muted-foreground hover:text-inherit;
+    @apply md:leading-loose md:my-8;
+    @apply last-of-type:mb-0;
+}
+.service__item .service__item__text {
+    @apply text-sm md:text-base;
+}

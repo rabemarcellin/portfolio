@@ -1,0 +1,25 @@
+
+@reference "../../../app/theme.css";
+
+.project__dashboard {
+    @apply border shadow-lg relative h-screen overflow-y-auto overflow-x-hidden w-full bg-card rounded-2xl px-4;
+  }
+  
+  .project__dashboard__table {
+    @apply grid grid-cols-7 h-full sticky top-0 left-0 divide-x;
+    @apply divide-divider;
+  }
+  .project__card {
+    @apply my-8 mx-4 max-w-max p-4 hover:bg-surface-hover hover:scale-105  transition;
+    @apply duration-500 delay-200 border border-surface-border bg-surface rounded-2xl;
+  }
+
+  .project__card:where(.dark, .dark *) {
+    --tw-shadow-color: color-mix(in srgb, var(--shadow-tint) 50%, transparent);
+  }
+
+  
+  .project__card__description {
+    @apply my-2 text-muted-foreground;
+}
+  

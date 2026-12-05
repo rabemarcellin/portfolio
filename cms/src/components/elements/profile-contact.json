@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_elements_profile_contacts",
+  "info": {
+    "displayName": "profile-contact"
+  },
+  "options": {},
+  "attributes": {
+    "contactType": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "group": {
+      "type": "enumeration",
+      "enum": [
+        "SocialNetwork",
+        "Contact"
+      ]
+    }
+  },
+  "config": {}
+}

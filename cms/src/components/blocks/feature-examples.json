@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_feature_examples",
+  "info": {
+    "displayName": "feature-examples"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "data": {
+      "type": "component",
+      "component": "shared.code",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

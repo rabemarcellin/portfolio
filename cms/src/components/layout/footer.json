@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "footer"
+  },
+  "options": {},
+  "attributes": {
+    "featureFlags": {
+      "type": "component",
+      "component": "elements.display-options",
+      "repeatable": false
+    },
+    "contact": {
+      "type": "component",
+      "component": "blocks.contact",
+      "repeatable": false
+    },
+    "copyrightText": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

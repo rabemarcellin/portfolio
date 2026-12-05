@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_basic_elements",
+  "info": {
+    "displayName": "basic-elements"
+  },
+  "options": {},
+  "attributes": {
+    "element": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

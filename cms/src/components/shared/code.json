@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_codes",
+  "info": {
+    "displayName": "code"
+  },
+  "options": {},
+  "attributes": {
+    "fileName": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "featureName": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

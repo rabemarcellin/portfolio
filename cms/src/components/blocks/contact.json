@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_blocks_contacts",
+  "info": {
+    "displayName": "contact"
+  },
+  "options": {},
+  "attributes": {
+    "formPlaceholders": {
+      "type": "component",
+      "component": "elements.contact-placeholders",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
