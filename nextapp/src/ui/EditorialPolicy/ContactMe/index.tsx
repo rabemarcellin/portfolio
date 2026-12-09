@@ -1,4 +1,5 @@
 import ContactUs from "@/src/components/LandingPage/ContactUs"
+import { CV_PATH } from "@/src/lib/constants";
 
 const command = "mail"
 const contact = {
@@ -31,8 +32,8 @@ const ContactMe = () => {
                             </a>
                         </li>
                         <li>
-                            <a href="/file/CV.pdf" target="_blank" className="text-info underline underline-offset-4">
-                                Télécharger le CV
+                            <a href={CV_PATH} target="_blank" className="text-info underline underline-offset-4">
+                                Télécharger mon CV
                             </a>
                         </li>
                     </ul>

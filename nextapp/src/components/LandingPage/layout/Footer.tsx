@@ -2,6 +2,7 @@ import ContactUs from "../ContactUs";
 import { BsFacebook, BsLinkedin, BsWhatsapp  } from "react-icons/bs";
 import { TbBrandGmail } from "react-icons/tb";
 import SmoothLink from "@/src/components/ui/link/SmoothLink/SmoothLink";
+import { CV_PATH } from "@/src/lib/constants";
 
 export default function LandingPageFooter() {
 
@@ -73,7 +74,7 @@ export default function LandingPageFooter() {
 
                     <li className="">
                       <a
-                        href="/file/CV.pdf"
+                        href={CV_PATH}
                         target="_blank"
                         className="transition duration-300 flex gap-4 items-center"
                       >

@@ -8,7 +8,7 @@ const certificates = [
     detail: "Orange Digital Center · Septembre 2023",
   },
   {
-    src: "/images/certificates/hackathon%20(1).png",
+    src: "/images/certificates/hackathonHUI.png",
     alt: "Certificat de participation au hackathon inter-universitaire 2022",
     title: "Hackathon inter-universitaire",
     detail: "Avril 2022",
@@ -31,7 +31,7 @@ const ExtraActivities = () => {
                 alt={certificate.alt}
                 width={1600}
                 height={1200}
-                className="h-auto w-full border border-border"
+                className="h-auto w-full"
               />
             </a>
             <p className="mt-3 text-sm">{certificate.title}</p>

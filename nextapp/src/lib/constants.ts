@@ -1,0 +1,1 @@
+export const CV_PATH = "/file/CV_Marcellin_RABE_Fullstack_Developer.pdf";

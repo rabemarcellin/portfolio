@@ -11,18 +11,21 @@ const proofs = [
     href: "https://myauxilium.ai",
     linkLabel: "Voir le produit",
     description: `
-myAuxilium est une plateforme d’IA, concurrente de ChatGPT, chez Constellation Group. J’y contribue depuis plus de deux ans. J’y suis entré comme stagiaire, et je continue aujourd’hui en freelance.
+myAuxilium est une plateforme, ou des agents AI collaborent avec organisation et équipe pour gagner du temps et de productivité.
 
-Je ne participe qu’au front, en React et Vite, avec TypeScript et Redux. J’y tiens les systèmes d’authentification et l’affichage des réponses de l’IA. Le back est en FastAPI : je peux le lire et le comprendre, et je n’y livre pas de code.
-
-En parallèle, je travaille avec les PMO et le chef de projet. Nous définissons les tâches et nous les suivons selon Scrum. J’assiste l’équipe DevOps pendant les déploiements, et je récupère les retours. J’accompagne aussi les nouveaux stagiaires pour les intégrer au projet front.
-
-Le produit est déjà en ligne. Je reste sur le front déjà en place, et je m’aligne sur le Scrum de l’équipe.
+De stagiare à freelance, jusqu'à l'accompagnement des nouveaux stagiaires.
+On a construit myAuxilium avec une organisation qui mène à une feature en ligne: discuter et planifier la nouvelle besoin de l'application avec les Product Owner et le Chef de projet.
+De deux, dans la partie coding, je suis chargé de la partie UI du projet, assisté avec Cursor, et en etroite collaboration avec l'équipe backend. De trois, aligner l'application avec l'équipe devOps avant le déploiement.
 
 - React
-- Vite
+- Redux 
 - TypeScript
-- Redux
+- Tailwind CSS 
+- MySQL
+- FastAPI
+- Figma
+- Cursor
+- Scrum
 `,
   },
   {
@@ -33,13 +36,12 @@ Le produit est déjà en ligne. Je reste sur le front déjà en place, et je m�
     href: "https://www.twifone.com",
     linkLabel: "Voir Twisales",
     description: `
-Twisales est une application de centre d’appels VoIP, elle aussi chez Constellation Group.
+Twisales est une application de centre d’appels VoIP.
 
-J’y ai traité les retours clients. Le back et le front sont en Node.js, sur une structure MVC, et j’ai travaillé des deux côtés. Le suivi se faisait avec le chef de projet et les PMO.
+Je traite les tâches consigné par le Product Owner. Le travail et revue par le Chef de projet et validé par les tests fonctionnels du Product Owner.
 
-Je suis resté dans la structure MVC déjà en place, du back jusqu’au front.
-
-- Node.js
+- ExpressJs
+- MongoDB
 - MVC
 `,
   },
@@ -52,11 +54,9 @@ Je suis resté dans la structure MVC déjà en place, du back jusqu’au front.
     href: "https://mrspot.com",
     linkLabel: "Voir le site",
     description: `
-MR SPOT vend des UC en ligne. Il leur fallait un site vitrine pour présenter l’activité.
+MR SPOT, c'est la marque qui te construit tout ton setup gaming / workspace, pièces, déco et accessoires sur commande, avec garantie et SAV, et qui propose aussi des solutions tech et logiciels pour les entreprises.
 
-J’ai fait ce site avec Next.js. Les données sont tenues dans Strapi, qui sert de CMS.
-
-Le contenu vit dans Strapi. Le site l’affiche, et l’équipe peut le mettre à jour sans repasser par le code.
+J'ai construit le site vitrine avec Next.js et Strapi.
 
 - Next.js
 - Strapi
@@ -68,7 +68,7 @@ const HowIContributeToEachProject = () => {
   return (
     <section id="preuves" className="scroll-mt-24">
       {proofs.map((proof) => (
-        <article key={proof.id} id={proof.id} className="scroll-mt-24 flex flex-col gap-8 py-10 md:flex-row md:py-16">
+        <article key={proof.id} id={proof.id} className="scroll-mt-24 flex flex-col lg:gap-8 py-10 md:flex-row md:py-16">
           <div className="w-full md:w-72 md:shrink-0">
             <div className="mb-4">Comment j&apos;ai contribué à</div>
             <h2 className="mt-3 text-3xl font-medium md:text-4xl">{proof.name}</h2>

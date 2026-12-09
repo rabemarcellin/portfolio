@@ -7,6 +7,7 @@ import {
   promise,
   proofs,
 } from "@/src/lib/editorialPolicy/story";
+import { CV_PATH } from "@/src/lib/constants";
 
 function Prompt({ command }: { command: string }) {
   return (
@@ -194,8 +195,8 @@ const Story = () => {
                 </a>
               </li>
               <li>
-                <a href="/file/CV.pdf" target="_blank" className="text-info underline underline-offset-4">
-                  Télécharger le CV
+                <a href={CV_PATH} target="_blank" className="text-info underline underline-offset-4">
+                  Télécharger mon CV
                 </a>
               </li>
             </ul>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import MarkdownDescription from "@/src/ui/EditorialPolicy/MarkdownDescription";
+import AppLinkButton from "../../components/button/AppLinkButton";
 
 const now = [
   {
@@ -10,41 +11,30 @@ const now = [
     href: "https://myauxilium.ai",
     linkLabel: "Voir le produit",
     description: `
-Je continue sur myAuxilium. J’y suis passé de stagiaire à freelance, et je reste sur le front.
-
-Je reste sur React et Vite, avec TypeScript et Redux : authentification, et affichage des réponses de l’IA. Je définis et je suis les tâches en Scrum avec les PMO et le chef de projet. J’assiste toujours l’équipe DevOps au déploiement, je récupère les retours, et j’intègre les nouveaux stagiaires au projet front.
-
-Même produit, même front. Quand l’écran dépend du back, je lis le FastAPI pour comprendre ce qu’il faut afficher, et je livre côté React.
-
-- React
-- Vite
-- TypeScript
-- Redux
+Je continue à participer au développement de myAuxilium. 
 `,
   },
-  {
-    name: "Back-office MR SPOT",
-    logo: "/images/landing-page/projects/logo/MRSPOT_dark.png",
-    where: "MR SPOT",
-    when: "En cours",
-    description: `
-Le site vitrine est en place. MR SPOT, qui vend des UC en ligne, a maintenant besoin d’un outil pour l’entreprise elle-même.
+//   {
+//     name: "Back-office MR SPOT",
+//     logo: "/images/landing-page/projects/logo/MRSPOT_dark.png",
+//     where: "MR SPOT",
+//     when: "En cours",
+//     description: `
+// Le site vitrine est en place. MR SPOT, qui vend des UC en ligne, a maintenant besoin d’un outil pour l’entreprise elle-même.
 
-Je construis leur application de back-office.
+// Je construis leur application de back-office.
 
-Elle vient à côté du site Next.js et du CMS Strapi déjà en ligne. L’équipe garde ses données, et le back-office sert le travail interne.
-`,
-  },
+// Elle vient à côté du site Next.js et du CMS Strapi déjà en ligne. L’équipe garde ses données, et le back-office sert le travail interne.
+// `,
+//   },
   {
     name: "Bot Messenger / WhatsApp",
     where: "Page du client",
     when: "En cours",
     description: `
-Le client répond à ses clients sur Facebook Messenger et sur WhatsApp. Les informations à donner sont déjà dans ses fichiers Excel ou Google Sheets.
+Le bot vend à ta place, reponse instantannée, experience utilisateur en montée, et une entreprise qui s'accroit.
 
-Je mets à disposition un bot alimenté par l’IA, relié en back-office à ces fichiers. Le bot parle sur la page et répond au client.
-
-Je garde la page que le client a déjà, et le fichier qu’il tient déjà. Le bot s’y branche, au lieu d’ouvrir un autre outil.
+Un bot messenger, un fichier excel/google sheets,  une IA qui parle comme ton partenaire de vente, un backoffice et je les lie entre eux pour t'aider a ne jamais manquer la discussion avec ton future client
 
 - Messenger
 - WhatsApp
@@ -62,7 +52,7 @@ const WhatImWorkingNow = () => {
         <article
           key={item.name}
           id={index === 0 ? "maintenant" : undefined}
-          className="scroll-mt-24 flex flex-col gap-8 py-10 md:flex-row md:py-16"
+          className="scroll-mt-24 flex flex-col lg:gap-8 py-10 md:flex-row md:py-16"
         >
           <div className="w-full md:w-72 md:shrink-0">
             <div className="mb-4">Sur quoi je suis maintenant</div>
@@ -97,15 +87,14 @@ const WhatImWorkingNow = () => {
       ))}
       <div className="mx-auto max-w-xl py-16 text-center">
         <h2 className="text-3xl font-medium md:text-4xl">Votre projet a déjà un cadre</h2>
-        <p className="mt-4 leading-relaxed text-muted-foreground">
+        <p className="my-4 leading-relaxed text-muted-foreground">
           Dites-moi le produit, ce qui est déjà en place, et ce que vous attendez. Si ça correspond à la façon dont je travaille, je vous réponds.
         </p>
-        <a
-          href="#contact"
-          className="mt-8 inline-block bg-success px-5 py-3 font-mono text-sm text-success-foreground"
-        >
-          Parlons de votre projet
-        </a>
+        <div className="flex justify-center">
+
+        <AppLinkButton href="#contact" text="Parlons de votre projet" />
+        </div>
+
       </div>
     </section>
   );

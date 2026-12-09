@@ -1,4 +1,6 @@
+import { cn } from "@/src/lib/utils";
 import Image from "next/image";
+import AppLinkButton from "../../components/button/AppLinkButton";
 
 const WhatIDo = () => {
     const promise = {
@@ -29,7 +31,7 @@ const WhatIDo = () => {
     return (
         <section>
              <div className="flex flex-col gap-2 text-muted-foreground sm:flex-row sm:items-center sm:divide-x sm:[&_h2]:px-4">
-                        <h2 className="text-xl sm:text-2xl">+2 ans d'experience</h2>
+                        <h2 className="text-xl sm:text-2xl">+3 ans d'experience</h2>
                         <h2 className="text-xl sm:text-2xl">3 projets en production</h2>
                     </div>
                     <div className="flex items-center">
@@ -48,17 +50,7 @@ const WhatIDo = () => {
             <h1 className="mb-8 text-3xl leading-tight font-medium md:text-5xl">
                 {promise.sentence}
             </h1>
-            <a
-                href="#contact"
-                className="inline-flex rounded-md bg-foreground px-4 py-2.5 font-mono text-sm text-background"
-            >
-                Me contacter
-            </a>
-                
-
-                   
-                  
-
+            <AppLinkButton href="#contact" text="Me contacter" />
 
             <div>
                 <div className="w-full max-w-4xl mx-auto 2xl:relative flex justify-center">

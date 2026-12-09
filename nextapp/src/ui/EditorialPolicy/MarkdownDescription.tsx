@@ -19,7 +19,7 @@ const components: Components = {
 
 const MarkdownDescription = ({ content }: { content: string }) => {
   return (
-    <div className="mt-10">
+    <div className="lg:mt-10">
       <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
         {content}
       </ReactMarkdown>
